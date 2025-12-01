@@ -1,0 +1,14 @@
+langchain==0.0.331
+langchain-community==0.0.13
+langchain-openai==0.0.2
+openai==1.7.2
+tiktoken==0.5.2
+faiss-cpu==1.7.4
+unstructured==0.10.30
+python-dotenv==1.0.0
+pydantic==1.10.9
+requests==2.31.0
+numpy==1.26.4
+uvicorn==0.23.0
+gunicorn==21.2.0
+autopep8==2.0.4
