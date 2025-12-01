@@ -1,7 +1,3 @@
-# AI Companion (Replika / Paradot clone)
-
-<img src="./readme_resources/replika.jpg" alt="replika" width="450">
-
 ### How it works
 
 TL;DR
@@ -36,7 +32,7 @@ How memory works
 
 ### Install dependencies
 
-`poetry install --sync` or `poetry install`
+`pip install -r requirements.txt`
 
 ### Setup `.env` file
 
