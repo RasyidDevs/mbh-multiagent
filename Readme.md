@@ -43,6 +43,4 @@ OPENAI_API_KEY=XXXXXX
 
 ### Usage
 
-`py main.py` (Windows 11)
-
-`python main.py` (Mac)
+`streamlit run streamlit.py` 
